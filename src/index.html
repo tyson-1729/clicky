@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clicky - Visual Explainer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🎨 Clicky</h1>
+    <p class="subtitle">Speak your question, see it drawn</p>
+
+    <button id="mic-btn" class="mic-btn" title="Click to speak">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+        <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+        <line x1="12" y1="19" x2="12" y2="23"/>
+        <line x1="8" y1="23" x2="16" y2="23"/>
+      </svg>
+    </button>
+
+    <div id="transcript-box" class="transcript-box">
+      <span id="transcript-placeholder" class="placeholder">Your words will appear here...</span>
+      <span id="transcript-text" class="transcript-text"></span>
+    </div>
+
+    <!-- Fallback text input -->
+    <div class="fallback-input" id="fallback-input" style="display:none;">
+      <input type="text" id="text-input" class="text-input" placeholder="Type your question here..." />
+    </div>
+
+    <button id="explain-btn" class="explain-btn" disabled>
+      ✨ Start Explain
+    </button>
+
+    <p id="status" class="status">Press the mic to speak</p>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
